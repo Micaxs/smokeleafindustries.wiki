@@ -9,3 +9,7 @@ Same as any other minecraft crop, you can simply plant these on farmland.
 * Light Level requirement: 9
 * Requires Water: Yes
 * Requires Farmland: Yes
+
+## Crop Produce
+* 1x White Widow Bud
+* 1-2x White Widow Seeds
