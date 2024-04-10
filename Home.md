@@ -1,6 +1,5 @@
-# Smokeleaf Industry Wiki
+# Introduction
 
-**Geting Started**
 
 
 
