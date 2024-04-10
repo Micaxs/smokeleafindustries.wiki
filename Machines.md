@@ -1,15 +1,15 @@
 # Weed Generator
-## Recipe
+## Crafting Recipe
 
 
 # Weed Grinder
-## Recipe
+## Crafting Recipe
 
 # Weed Liquifier
-## Recipe
+## Crafting Recipe
 
 # Seed Mutator
-## Recipe
+## Crafting Recipe
 
 # Weed Extractor
-## Recipe
+## Crafting Recipe
